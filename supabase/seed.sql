@@ -1,0 +1,3 @@
+-- Fake test data for local development and testing.
+-- Never put real student, teacher, or admin personal data in this file.
+-- Populate once the numbered migration files are added to supabase/migrations/.
